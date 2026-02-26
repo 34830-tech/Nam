@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans+Thai:wght@100..800&display=swap');
+body{
+    background-color: pink;
+    background-image: url(images/ดอกบัว.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed
+}
+h1{
+    border-style: double;
+    border-width: 5px;
+    border-color: black;
+    font-family: "Playpen Sans Thai",h1;
+}
+article{
+    font-family:"Playpen Sans Thai",h3 ,p;
+}
+main{
+    width: 50%;
+    height: 400px;
+    background-color: rgb(59, 231, 16);
+    padding: 20px;
+    border: 10px solid green;
+    margin-top: 10px;
+    margin-left: 50px;
+    text-align: justify;
+    text-decoration-line: underline ;
+}

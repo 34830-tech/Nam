@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans+Thai:wght@100..800&display=swap');
+body{
+    background-color: rgb(245, 117, 177);
+    background-image: url(images/พระ.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed
+}
+h1 {
+    color: violet;
+    border-style: double;
+    border-width: 5px;
+    border-color: black;
+    font-family: "Playpen Sans Thai",h1;
+}
